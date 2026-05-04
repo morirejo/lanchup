@@ -1,0 +1,7 @@
+daos\InstructorDAO.class
+config\Config.class
+daos\IInstructorDAO.class
+models\Course.class
+models\Instructor.class
+com\mycompany\restaurantsmongo\RestaurantsMongo.class
+daos\InstructorController.class
